@@ -308,4 +308,48 @@ tfoot td {
 }
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
-/* PHA_2 */
+/* PHA_2 *//* Quy tắc gốc cho điện thoại (< 768px) */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.card {
+  flex-basis: 100%;
+}
+
+.header-inner {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.main-nav ul {
+  flex-wrap: wrap;
+}
+
+.stats {
+  flex-direction: column;
+}
+
+/* Tablet (>= 768px) */
+@media (min-width: 768px) {
+  .card {
+    flex-basis: 48%;
+  }
+
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .stats {
+    flex-direction: row;
+  }
+}
+
+/* Desktop (>= 1024px) */
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: 23%;
+  }
+}
